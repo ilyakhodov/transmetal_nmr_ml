@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated article below."
+title: "Transition-metal NMR chemical shift prediction using machine learning"
+type: software
+authors:
+  - family-names: Isaev
+    given-names: Yaroslav I.
+  - family-names: Khodov
+    given-names: Ilya A.
+    orcid: https://orcid.org/0000-0003-2439-9290
+repository-code: https://github.com/ilyakhodov/transmetal_nmr_ml
+preferred-citation:
+  type: article
+  title: "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?"
+  authors:
+    - family-names: Isaev
+      given-names: Y. I.
+    - family-names: Kovalev
+      given-names: A. E.
+    - family-names: Ksenofontov
+      given-names: A. A.
+    - family-names: Makarov
+      given-names: D. M.
+    - family-names: Khodov
+      given-names: Ilya A.
+      orcid: https://orcid.org/0000-0003-2439-9290
+  journal: Journal of Chemical Information and Modeling
+  year: 2026
+  volume: 66
+  issue: 16
+  start: 9916
+  end: 9928
+  doi: 10.1021/acs.jcim.6c01787
