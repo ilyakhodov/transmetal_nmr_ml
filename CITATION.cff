@@ -5,6 +5,10 @@ type: software
 authors:
   - family-names: Isaev
     given-names: Yaroslav I.
+  - family-names: Kovalev
+    given-names: Alexey E.
+  - family-names: Makarov
+    given-names: Dmitriy M.
   - family-names: Khodov
     given-names: Ilya A.
     orcid: https://orcid.org/0000-0003-2439-9290
@@ -31,3 +35,4 @@ preferred-citation:
   start: 9916
   end: 9928
   doi: 10.1021/acs.jcim.6c01787
+
