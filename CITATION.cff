@@ -12,7 +12,7 @@ authors:
   - family-names: Khodov
     given-names: Ilya A.
     orcid: https://orcid.org/0000-0003-2439-9290
-repository-code: https://github.com/ilyakhodov/transmetal_nmr_ml
+repository-code: https://github.com/ilyakhodov/NMR-Shift-ML-Mn-Fe-Nb-Mo
 preferred-citation:
   type: article
   title: "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?"
@@ -34,5 +34,3 @@ preferred-citation:
   issue: 16
   start: 9916
   end: 9928
-  doi: 10.1021/acs.jcim.6c01787
-
